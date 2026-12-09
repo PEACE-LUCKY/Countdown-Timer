@@ -126,32 +126,71 @@ body {
 }
 
 
-/* mobile responsiveness */
+
+/* Mobile responsiveness */
 
 @media (max-width: 480px) {
 
+    body {
+        padding: 8px;
+        overflow-x: hidden;
+    }
+
     .timer-container {
-        padding: 30px 20px;
+        width: 85%;
+        max-width: 240px;
+        padding: 18px 14px;
+        border-radius: 28px;
     }
 
     .timer-container h1 {
-        font-size: 25px;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .timer-container > p {
+        font-size: 9px;
+        margin-bottom: 12px;
     }
 
     .timer-display {
-        font-size: 52px;
+        font-size: 29px;
+        letter-spacing: 0;
+        margin-bottom: 12px;
+    }
+
+    .timer-input {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        margin-bottom: 12px;
+    }
+
+    .timer-input label {
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .timer-input input {
+        width: 75px;
+        padding: 6px;
+        font-size: 11px;
     }
 
     .timer-buttons {
-        gap: 15px;
+        gap: 8px;
+        margin-top: 12px;
     }
 
     .timer-buttons button {
-        width: 50px;
-        height: 50px;
-        font-size: 17px;
+        width: 32px;
+        height: 32px;
+        font-size: 11px;
+    }
+
+    #timer-message {
+        font-size: 9px;
+        margin-top: 10px;
     }
 }
-
-
-
