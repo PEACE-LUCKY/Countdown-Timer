@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="timer-container">
+
+        <h1>Countdown Timer</h1>
+
+        <p>Set your time and start counting down.</p>
+
+        <div class="timer-display">
+            05:00
+        </div>
+
+        <div class="timer-input">
+            <label for="minutes">Enter minutes:</label>
+            <input type="number" class="js-number-input" id="minutes" min="1" placeholder="Enter minutes">
+        </div>
+
+        <div class="timer-buttons">
+
+    <button id="start-button" aria-label="Start timer" title="Start">
+        <i class="fa-solid fa-play"></i>
+    </button>
+
+    <button id="pause-button" aria-label="Pause timer" title="Pause">
+        <i class="fa-solid fa-pause"></i>
+    </button>
+
+    <button id="reset-button" aria-label="Reset timer" title="Reset">
+        <i class="fa-solid fa-rotate-left"></i>
+    </button>
+
+</div>
+
+        <p id="timer-message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
