@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: darkmagenta;
+    background-color: rgb(31, 30, 30);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -19,7 +19,8 @@ body {
     width: 100%;
     max-width: 450px;
     padding: 50px 30px;
-    border-radius: 100%;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
     text-align: center;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
@@ -39,7 +40,7 @@ body {
 .timer-display {
     font-size: 65px;
     font-weight: bold;
-    color: #61b79a;
+    color: green;
     margin-bottom: 30px;
     letter-spacing: 3px;
     
@@ -159,25 +160,7 @@ body {
         margin-bottom: 12px;
     }
 
-    .timer-input {
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        gap: 6px;
-        margin-bottom: 12px;
-    }
-
-    .timer-input label {
-        font-size: 9px;
-        white-space: nowrap;
-    }
-
-    .timer-input input {
-        width: 75px;
-        padding: 6px;
-        font-size: 11px;
-    }
-
+   
     .timer-buttons {
         gap: 8px;
         margin-top: 12px;
